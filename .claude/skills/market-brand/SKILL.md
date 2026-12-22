@@ -3,7 +3,7 @@ name: market-brand
 description: "Analyse marketing voice, positioning and message consistency across channels. Use for brand guidelines or a message hierarchy."
 ---
 
-# Kalsify Marketing · Brand Voice
+# Mindful Marketing · Brand Voice
 
 Collect representative lines by audience, channel and stage. Distinguish approved standards from observed patterns. When no samples exist, present a proposed voice and test examples.
 
