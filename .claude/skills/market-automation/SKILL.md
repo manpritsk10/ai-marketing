@@ -3,7 +3,7 @@ name: market-automation
 description: "Design marketing workflows for CRM, email, Make or n8n with safe retries, preference checks, monitoring and recovery."
 ---
 
-# Kalsify Marketing · Marketing Automation
+# Mindful Marketing · Marketing Automation
 
 Define trigger, source of truth, lifecycle state, approved purpose and desired final state. Map only necessary fields using fictional values. Identify which system owns each field, its type, consent source and timestamp, timezone, retention and update rules. Keep credentials in the platform's secret store. Avoid personal data in logs.
 
