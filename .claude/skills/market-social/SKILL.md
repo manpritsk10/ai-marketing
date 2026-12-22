@@ -3,7 +3,7 @@ name: market-social
 description: "Build an editorial calendar and channel-specific posts, short videos and repurposing plans for organic social media."
 ---
 
-# Kalsify Marketing · Social Calendar
+# Mindful Marketing · Social Calendar
 
 Set the audience question, channel, objective, local timezone, date range and production capacity. Distinguish original shoots from adaptations. Default to a small pilot week when dates are open. Treat proposed publishing times as test slots unless analytics support them.
 
