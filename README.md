@@ -1,7 +1,7 @@
-# Kalsify Marketing
+# Mindful Marketing
 
 **18 marketing specialists for Claude Code and Codex**  
-By Manprit Kalsi · Kalsify
+By Manprit Kalsi · Mindful
 
 Bring a brief, a page or a set of numbers. Get a campaign plan, finished copy, a measurement check or a client report. Start with [the coordinator](.claude/skills/market/SKILL.md) or call an individual specialist.
 
@@ -99,4 +99,4 @@ git push -u origin improve-market-funnel
 gh pr create --repo manpritsk10/ai-marketing --base main --web
 ```
 
-Include a fictional example, the expected behaviour and a failure case. For design and research workflows, visit [Kalsify Design](https://github.com/manpritsk10/ai-ux-design).
+Include a fictional example, the expected behaviour and a failure case. For design and research workflows, visit [Mindful Design](https://github.com/manpritsk10/ai-ux-design).
