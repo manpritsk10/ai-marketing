@@ -3,7 +3,7 @@ name: market-copy
 description: "Write persuasive ad, sales, landing page and product copy, or diagnose and rewrite weak conversion messaging."
 ---
 
-# Kalsify Marketing · Conversion Copy
+# Mindful Marketing · Conversion Copy
 
 Return ready-to-use words before commentary. Establish the reader's buying stage, offer, actual next screen, strongest objection and supported evidence. Preserve exact prices, exclusions, dates and names. If the mechanism is unclear, use neutral wording and flag the missing fact.
 
