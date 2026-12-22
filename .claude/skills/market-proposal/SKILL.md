@@ -3,7 +3,7 @@ name: market-proposal
 description: "Draft marketing proposals, scoped service packages, statements of work and client-ready implementation plans."
 ---
 
-# Kalsify Marketing · Client Proposals
+# Mindful Marketing · Client Proposals
 
 Use the client brief and verified observations. Identify the business decision, buyer, intended change and unresolved constraints. Distinguish what the client reported from what you inspected. If pricing is absent, leave fields for approval or use explicitly requested hypothetical scenarios.
 
