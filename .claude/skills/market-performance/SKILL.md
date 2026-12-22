@@ -3,7 +3,7 @@ name: market-performance
 description: "Analyse paid-media efficiency, reconcile measurement and propose controlled budget experiments across channels."
 ---
 
-# Kalsify Marketing · Performance Marketing
+# Mindful Marketing · Performance Marketing
 
 Confirm objective, currency, geography, timezone, attribution model, lookback window and source of truth. Align reporting dates and conversion maturity. Check duplicate purchase events, refunds, tax, returning customers and cross-channel overlap. Do not add platform-attributed revenue across networks without deduplication.
 
