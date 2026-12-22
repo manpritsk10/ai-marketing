@@ -3,7 +3,7 @@ name: market-influencer
 description: "Plan influencer selection, creator briefs, usage rights discussions, tracking and post-campaign review."
 ---
 
-# Kalsify Marketing · Creator Partnerships
+# Mindful Marketing · Creator Partnerships
 
 Define the audience, geography, buying moment, format, brand constraints and measurable outcome. Use real supplied profiles or verifiable public examples. Otherwise provide selection criteria and a blank shortlist. Keep personal contact data out of shared reports.
 
