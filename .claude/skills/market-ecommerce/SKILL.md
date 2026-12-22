@@ -3,7 +3,7 @@ name: market-ecommerce
 description: "Identify storefront, merchandising, checkout and repeat-purchase opportunities with evidence and contribution-aware experiments."
 ---
 
-# Kalsify Marketing · E-commerce Growth
+# Mindful Marketing · E-commerce Growth
 
 Set the market, currency, fulfilment promise, device and customer type. Follow a representative product from discovery through collection, detail, variants, bag and checkout. Stop before placing an order. Record stock, availability, quantity, discounts, shipping and returns where visible. Note mismatches between listing, selection and checkout.
 
