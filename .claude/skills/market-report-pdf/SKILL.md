@@ -3,7 +3,7 @@ name: market-report-pdf
 description: "Create, export and inspect a client-ready marketing PDF from supported data or an approved Markdown report."
 ---
 
-# Kalsify Marketing · PDF Reports
+# Mindful Marketing · PDF Reports
 
 Use approved report content where available. Preserve source references, date range, currency, labels and limitations. If working from raw data, validate comparable periods and calculations before layout. If no data exists, label a template clearly. Never present a mock result as measured.
 
