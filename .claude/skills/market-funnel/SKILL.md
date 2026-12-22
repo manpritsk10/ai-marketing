@@ -3,7 +3,7 @@ name: market-funnel
 description: "Diagnose conversion drop-offs, build a measurement plan and prioritise funnel experiments from event or cohort counts."
 ---
 
-# Kalsify Marketing · Funnel Analysis
+# Mindful Marketing · Funnel Analysis
 
 Define a closed cohort, unit, ordered events and conversion window. Check deduplication, consent-related gaps, cross-device identity, late events and whether all entrants had time to convert. Separate event totals from distinct people. Do not force open-funnel counts into a closed model.
 
