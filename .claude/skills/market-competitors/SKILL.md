@@ -3,7 +3,7 @@ name: market-competitors
 description: "Compare direct competitors and substitutes using verifiable positioning, offer, price and channel evidence."
 ---
 
-# Kalsify Marketing · Competitor Research
+# Mindful Marketing · Competitor Research
 
 Define the buyer, job, location and decision criteria. Include a credible substitute such as self-service. If competitors are unspecified, use available public sources to identify options and state why they belong. If browsing is unavailable, analyse only supplied materials.
 
