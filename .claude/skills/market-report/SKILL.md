@@ -3,7 +3,7 @@ name: market-report
 description: "Produce a source-linked Markdown marketing report with comparable KPIs, decisions and next experiments."
 ---
 
-# Kalsify Marketing · Marketing Report
+# Mindful Marketing · Marketing Report
 
 Ask what decision the report serves when it cannot be inferred. Identify the reader, reporting dates, comparison period, channels, markets, currency and sources. Match the level of detail to the audience. If no results are supplied, prepare an unpopulated report and data request.
 
