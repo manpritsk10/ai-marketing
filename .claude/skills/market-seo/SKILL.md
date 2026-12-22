@@ -3,7 +3,7 @@ name: market-seo
 description: "Audit search intent, content quality, site structure and organic discovery for pages or topic clusters."
 ---
 
-# Kalsify Marketing · SEO Content Audit
+# Mindful Marketing · SEO Content Audit
 
 Set the searcher's task, locale, language, target pages and intent. Use current sources for changing search guidance. Separate live inspection, page source, analytics and assumptions. If only supplied text exists, restrict findings to content. Never invent search volume, ranking, indexing or traffic.
 
