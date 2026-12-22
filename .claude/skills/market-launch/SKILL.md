@@ -3,7 +3,7 @@ name: market-launch
 description: "Plan a product, service or course launch with dependencies, messaging, channel timing and contingency decisions."
 ---
 
-# Kalsify Marketing · Launch Planning
+# Mindful Marketing · Launch Planning
 
 Define release type, market, buyer, offer, capacity, objective, timezone and decision owner. When the date is uncertain, use T-minus and T-plus milestones. Determine what can be promised today and what depends on approval or availability.
 
