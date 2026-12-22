@@ -3,7 +3,7 @@ name: market-emails
 description: "Create lifecycle sequences for leads, trials, onboarding, cart recovery, retention or reactivation with copy and exit logic."
 ---
 
-# Kalsify Marketing · Email Sequences
+# Mindful Marketing · Email Sequences
 
 Identify the recipient's relationship, permission, triggering event, desired outcome, sending timezone and reason to stop. Separate service notices from promotions. Exclude opt-outs, hard bounces and inappropriate segments. Never assume a purchased list is eligible.
 
