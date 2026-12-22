@@ -3,7 +3,7 @@ name: market-ads
 description: "Create paid social, search and display concepts, scripts and creative test plans from an offer and audience."
 ---
 
-# Kalsify Marketing · Ad Creative
+# Mindful Marketing · Ad Creative
 
 Clarify the conversion, audience context, placement, buying stage, proof and landing destination. Preserve actual offer terms and brand restrictions. Verify current platform specifications before presenting them as mandatory. If unknown, list production assumptions.
 
