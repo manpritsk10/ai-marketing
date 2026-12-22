@@ -3,7 +3,7 @@ name: market-audit
 description: "Audit marketing across acquisition, messaging, conversion and retention. Use for a marketing health check or prioritised growth roadmap."
 ---
 
-# Kalsify Marketing · Marketing Audit
+# Mindful Marketing · Marketing Audit
 
 Lead with the decision to make this week. Define the customer, geography, buying moment and conversion event. Record which URLs, screenshots, time periods and data sources were actually available.
 
