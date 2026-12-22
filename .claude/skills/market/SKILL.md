@@ -1,9 +1,9 @@
 ---
 name: market
-description: "Route a marketing task to the appropriate Kalsify specialist, maintain a shared campaign brief and run a pre-launch review."
+description: "Route a marketing task to the appropriate Mindful specialist, maintain a shared campaign brief and run a pre-launch review."
 ---
 
-# Kalsify Marketing · Marketing Coordinator
+# Mindful Marketing · Marketing Coordinator
 
 Interpret the text after /market or $market as a subcommand plus a brief, or a natural-language request. For help, display the supported routes with one example. Never pass a user's command text to a shell.
 
