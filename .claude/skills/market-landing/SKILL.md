@@ -3,7 +3,7 @@ name: market-landing
 description: "Review landing pages for intent match and conversion friction, then provide rewritten sections and a test plan."
 ---
 
-# Kalsify Marketing · Landing Page Review
+# Mindful Marketing · Landing Page Review
 
 Collect the referring message, page or screenshots, primary conversion and device context. Review what is actually visible. Separate observations from behaviour requiring analytics or live interaction. For an inaccessible URL request a screenshot or source text and give a targeted inspection plan.
 
